@@ -1,0 +1,9 @@
+pandas
+requests
+numpy
+scikit-learn
+matplotlib
+mlflow
+seaborn
+ipykernel
+jupyter
